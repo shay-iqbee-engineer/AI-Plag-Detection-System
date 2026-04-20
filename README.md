@@ -24,8 +24,7 @@ To set up the project locally, follow these steps:
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/ankitsharma-tech/Generative-AI-Detection.git
-   cd Generative-AI-Detection
+   git clone https://github.com/shay-iqbee-engineer/AI-Plag-Detection-System.git
    ```
 
 2. **Install frontend dependencies**:
